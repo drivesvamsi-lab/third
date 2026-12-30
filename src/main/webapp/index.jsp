@@ -128,7 +128,7 @@ for (let i = 0; i < 24; i++) {
 document.getElementById("say").addEventListener("click", () => {
   if (!("speechSynthesis" in window)) return;
   speechSynthesis.cancel();
-  speechSynthesis.speak(new SpeechSynthesisUtterance("vamsi"));
+  speechSynthesis.speak(new SpeechSynthesisUtterance("vamsi vamsi"));
 });
 </script>
 </body>
